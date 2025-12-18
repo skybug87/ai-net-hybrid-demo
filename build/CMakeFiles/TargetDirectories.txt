@@ -1,0 +1,5 @@
+/home/crystal/projects/ai-net-hybrid-demo/build/CMakeFiles/cpu_backend.dir
+/home/crystal/projects/ai-net-hybrid-demo/build/CMakeFiles/server.dir
+/home/crystal/projects/ai-net-hybrid-demo/build/CMakeFiles/client.dir
+/home/crystal/projects/ai-net-hybrid-demo/build/CMakeFiles/edit_cache.dir
+/home/crystal/projects/ai-net-hybrid-demo/build/CMakeFiles/rebuild_cache.dir

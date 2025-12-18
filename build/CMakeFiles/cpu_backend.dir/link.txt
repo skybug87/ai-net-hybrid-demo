@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcpu_backend.a CMakeFiles/cpu_backend.dir/backends/cpu_infer.cpp.o
+/usr/bin/ranlib libcpu_backend.a
